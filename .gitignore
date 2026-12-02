@@ -1,0 +1,38 @@
+# Personal planning & local notes (never pushed to GitHub)
+LEARNING_PLAN.md
+*.local.md
+
+# Upstream third-party repositories (kept separate from personal work)
+flix/
+XLeRobot/
+lerobot/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+
+# Build & C++ / Arduino outputs
+build/
+*.o
+*.so
+*.elf
+*.bin
+*.hex
+
+# Large simulation logs / media
+*.bag
+*.mcap
+*.mp4
+*.mkv
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
