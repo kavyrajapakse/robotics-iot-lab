@@ -1,6 +1,7 @@
 # Personal planning & local notes (never pushed to GitHub)
 LEARNING_PLAN.md
 *.local.md
+secrets.h
 
 # Upstream third-party repositories (kept separate from personal work)
 flix/
